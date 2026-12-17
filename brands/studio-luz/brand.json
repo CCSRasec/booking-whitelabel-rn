@@ -1,0 +1,64 @@
+{
+  "id": "studio-luz",
+  "displayName": "Studio Luz",
+  "scheme": "studioluz",
+  "ios": { "bundleIdentifier": "dev.ccsrasec.booking.studioluz" },
+  "android": { "package": "dev.ccsrasec.booking.studioluz" },
+  "colors": {
+    "primary": "#8E3B6B",
+    "onPrimary": "#FFFFFF",
+    "background": "#FBF6F9",
+    "surface": "#FFFFFF",
+    "text": "#2A1F26",
+    "muted": "#75666F",
+    "danger": "#B3261E",
+    "success": "#2E7D32"
+  },
+  "shop": {
+    "timeZone": "America/Manaus",
+    "slotStepMinutes": 30,
+    "minLeadMinutes": 60,
+    "minCancelNoticeMinutes": 1440,
+    "holdTtlMinutes": 10,
+    "onlineDiscountBps": 0,
+    "bookingWindowDays": 21,
+    "weekly": {
+      "1": { "open": "10:00", "close": "18:00", "breaks": [{ "start": "13:00", "end": "14:00" }] },
+      "2": { "open": "10:00", "close": "18:00", "breaks": [{ "start": "13:00", "end": "14:00" }] },
+      "3": { "open": "10:00", "close": "18:00", "breaks": [{ "start": "13:00", "end": "14:00" }] },
+      "4": { "open": "10:00", "close": "20:00", "breaks": [{ "start": "13:00", "end": "14:00" }] },
+      "5": { "open": "10:00", "close": "20:00", "breaks": [{ "start": "13:00", "end": "14:00" }] }
+    }
+  },
+  "catalog": {
+    "services": [
+      {
+        "id": "design-sobrancelha",
+        "name": "Design de sobrancelha",
+        "durationMinutes": 30,
+        "priceCents": 6000
+      },
+      {
+        "id": "limpeza-pele",
+        "name": "Limpeza de pele",
+        "durationMinutes": 90,
+        "priceCents": 18000
+      },
+      { "id": "massagem", "name": "Massagem relaxante", "durationMinutes": 60, "priceCents": 15000 }
+    ],
+    "professionals": [
+      {
+        "id": "carla",
+        "name": "Carla",
+        "serviceIds": ["design-sobrancelha", "limpeza-pele"],
+        "weekdays": [1, 2, 3, 4, 5]
+      },
+      {
+        "id": "marina",
+        "name": "Marina",
+        "serviceIds": ["limpeza-pele", "massagem"],
+        "weekdays": [2, 4, 5]
+      }
+    ]
+  }
+}
