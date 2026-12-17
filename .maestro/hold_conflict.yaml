@@ -1,0 +1,18 @@
+# Conflito: gere o bundle com EXPO_PUBLIC_SIM_COMPETITOR_RATE=1 para todo hold perder a corrida.
+appId: dev.ccsrasec.booking.barbearianorte
+name: Horário tomado por outro cliente
+---
+- launchApp:
+    clearState: true
+- tapOn:
+    id: 'service-corte'
+- tapOn:
+    id: 'professional-rafael'
+- scrollUntilVisible:
+    element:
+      id: 'slot-.*'
+    direction: DOWN
+- tapOn:
+    id: 'slot-.*'
+    index: 0
+- assertVisible: '.*acabou de ser reservado por outra pessoa.*'

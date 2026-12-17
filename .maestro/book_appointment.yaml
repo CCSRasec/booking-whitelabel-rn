@@ -1,0 +1,27 @@
+# Agenda o primeiro horário livre do primeiro serviço. Marca: barbearia-norte.
+appId: dev.ccsrasec.booking.barbearianorte
+name: Agendar um horário
+---
+- launchApp:
+    clearState: true
+- assertVisible: 'Qual serviço hoje?'
+- tapOn:
+    id: 'service-corte'
+- tapOn:
+    id: 'professional-rafael'
+- scrollUntilVisible:
+    element:
+      id: 'slot-.*'
+    direction: DOWN
+- tapOn:
+    id: 'slot-.*'
+    index: 0
+- assertVisible:
+    id: 'hold-countdown'
+- tapOn:
+    id: 'confirm'
+- assertVisible:
+    id: 'confirmed'
+- tapOn:
+    id: 'go-appointments'
+- assertVisible: 'Confirmado'

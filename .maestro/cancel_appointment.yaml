@@ -1,0 +1,13 @@
+# Cancela o agendamento de demonstração (fica a 3+ dias, dentro do prazo).
+appId: dev.ccsrasec.booking.barbearianorte
+name: Cancelar um agendamento
+---
+- launchApp:
+    clearState: true
+- tapOn:
+    id: 'open-appointments'
+- tapOn:
+    id: 'cancel-seed-demo'
+- tapOn:
+    id: 'confirm-cancel-seed-demo'
+- assertVisible: 'Cancelado'
